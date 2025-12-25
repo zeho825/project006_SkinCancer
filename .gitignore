@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.pyc
+
+# Conda / venv
+.env/
+.venv/
+venv/
+miniforge3/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+
+# VSCode
+.vscode/
+
+# Data, Model
+data/
+model/
+
+# font
+*.ttf
+
+# 더미 코드
+0*.ipynb
+*_testset*
+*_result.ipynb
+modelling.ipynb
